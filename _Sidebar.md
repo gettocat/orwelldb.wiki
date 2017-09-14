@@ -5,4 +5,4 @@
 4. [$](https://github.com/gettocat/orwelldb/wiki/4.-$)
 5. [DB Adapter interface](https://github.com/gettocat/orwelldb/wiki/5.-DB-Adapter-interface)
 6. [Datascript protocol overview](https://github.com/gettocat/orwelldb/wiki/6.-Datascript-protocol-overview)
-7. json hex
+7. [json hex](https://github.com/gettocat/orwelldb/wiki/7.-Json-hex)
