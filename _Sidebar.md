@@ -1,5 +1,5 @@
 0. [Main idea](https://github.com/gettocat/orwelldb/wiki/0.-Main-Idea)
-1. Orwell simple usage
+1. [Orwell simple usage](https://github.com/gettocat/orwelldb/wiki/1.-Orwell-simple-usage)
 2. Import
 3. Export
 4. $
